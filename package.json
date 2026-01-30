@@ -48,7 +48,7 @@
     "echarts": "^5.5.0",
     "echarts-wordcloud": "^2.1.0",
     "element-plus": "2.11.1",
-    "fast-xml-parser": "^4.3.2",
+    "fast-xml-parser": "^5.3.4",
     "highlight.js": "^11.9.0",
     "jsencrypt": "^3.3.2",
     "jsoneditor": "^10.1.3",
